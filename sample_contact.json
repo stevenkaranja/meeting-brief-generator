@@ -1,0 +1,23 @@
+{
+  "company": "Ledgerly",
+  "deal": {
+    "deal_name": "Ledgerly — GTM Automation Suite (Annual)",
+    "stage": "Demo Scheduled",
+    "amount_usd": 18000,
+    "created_days_ago": 19,
+    "last_activity_days_ago": 3,
+    "next_meeting": "Pricing & rollout call, Thursday 2pm EAT"
+  },
+  "primary_contact": {
+    "name": "Amara Okonjo",
+    "title": "VP of Revenue Operations",
+    "email": "amara@ledgerly.africa",
+    "notes": "Requested a comparison against building in-house with an AI lead-qualification tool. Flagged budget approval needs CFO sign-off above $15k/yr."
+  },
+  "deal_history": [
+    { "event": "Inbound demo request via website form", "days_ago": 19 },
+    { "event": "Discovery call — confirmed pain point: manual lead qualification eating 10+ hrs/week", "days_ago": 14 },
+    { "event": "Product demo — positive reaction to ICP scoring, asked about HubSpot integration depth", "days_ago": 8 },
+    { "event": "Amara emailed asking for a pricing breakdown to bring to her CFO", "days_ago": 3 }
+  ]
+}
